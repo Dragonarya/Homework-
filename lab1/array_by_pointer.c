@@ -2,7 +2,7 @@
 
 int main() {
     int arr[4] = {10, 20, 30, 40};
-    int *ptr = arr; // Points to arr[0] (same as &arr[0])
+    int *ptr = arr; 
 
     
     printf("First element: %d\n", *ptr);        
