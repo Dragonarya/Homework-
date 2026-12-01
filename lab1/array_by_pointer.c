@@ -9,7 +9,7 @@ int main() {
     printf("Third element: %d\n", *(ptr + 2));  
 
     
-    *(ptr + 1) = 25; // Changes arr[1] from 20 to 25
+    *(ptr + 1) = 25; 
 
     
     for (int i = 0; i < 4; i++) {
